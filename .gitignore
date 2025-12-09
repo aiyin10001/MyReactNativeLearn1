@@ -1,0 +1,6 @@
+.codelink
+.bundle
+.vscode
+node_modules
+./android/.build/*
+./android/app/build/*
